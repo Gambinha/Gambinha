@@ -34,10 +34,6 @@
   <img height="180em" width="48%" height="320px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gambinha&layout=compact&langs_count=7&theme=tokyonight&hide_border=true"/>
   <img height="180em" width="48%" height="320px" src="https://github-readme-stats.vercel.app/api?username=Gambinha&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
 </div>
- 
-## 🛸 Commits [Commits]
- 
-![Snake animation](https://github.com/Gambinha/Gambinha/blob/output/github-contribution-grid-snake.svg)
   
 ## ⚡ Redes sociais [Social medias]
   
